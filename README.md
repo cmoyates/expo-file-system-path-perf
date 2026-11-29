@@ -7,7 +7,7 @@ Minimal reproduction for slow `File` / `Directory` construction and `.name` / `.
 ## Run
 
 ```sh
-npm install
+npm install   # or: bun install (tested)
 npx expo start --no-dev --minify
 ```
 
